@@ -1,0 +1,23 @@
+{
+  "name": "eye-photo",
+  "version": "1.4.8",
+  "description": "Get Eye.Photo product help, plan and billing summaries, invoices and PDFs, studio downloads, and manage supported studio workflows.",
+  "mcpServers": {
+    "eye-photo": {
+      "url": "https://eye.photo/mcp/plugin",
+      "type": "http",
+      "oauth": {
+        "enabled": true,
+        "clientId": "https://eye.photo/oauth/clients/gemini-cli",
+        "scopes": [
+          "studio:read",
+          "templates:write",
+          "exports:create",
+          "emails:send",
+          "studio:write",
+          "feedback:write"
+        ]
+      }
+    }
+  }
+}

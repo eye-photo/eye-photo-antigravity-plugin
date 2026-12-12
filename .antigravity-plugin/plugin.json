@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "eye-photo",
+  "displayName": "Eye.Photo",
+  "version": "1.4.8",
+  "description": "Get Eye.Photo product help, plan and billing summaries, invoices and PDFs, studio downloads, and manage supported studio workflows.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show my studios and help me get started.",
+    "Summarize my studio activity for last month.",
+    "Help me design a new iris art template."
+  ],
+  "author": {
+    "name": "EYEPIC, S.L.",
+    "url": "https://eye.photo"
+  },
+  "homepage": "https://eye.photo",
+  "repository": "https://github.com/eye-photo/eye-photo-antigravity-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "photography",
+    "iris",
+    "studio",
+    "art",
+    "reports"
+  ]
+}

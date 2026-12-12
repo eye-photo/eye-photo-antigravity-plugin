@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "eye-photo": {
+      "url": "https://eye.photo/mcp/plugin",
+      "oauth": {
+        "clientId": "https://antigravity.google/oauth/client-metadata.json"
+      }
+    }
+  }
+}
